@@ -1,1149 +1,1129 @@
 {
- "dated": [
-  {
-   "src": "slides/dated/PIAS_Oceanside_TurkeyTrot_2026_TV_1920x1080.jpg",
-   "start": "2026-11-19",
-   "end": "2026-11-26",
-   "seconds": 15
-  },
-  {
-   "src": "slides/dated/PIAS_HolidayHours_Thanksgiving_BlackFriday_2026_3up_TV_1920x1080.png",
-   "start": "2026-11-02",
-   "end": "2026-11-27",
-   "seconds": 15
-  },
-  {
-   "src": "slides/dated/PIAS_HolidayHours_Christmas_NewYear_2026_dated_TV_1920x1080.png",
-   "start": "2026-12-07",
-   "end": "2027-01-01",
-   "seconds": 15
-  },
-  {
-   "src": "slides/dated/bf-2026/bf-tv-basic-1920x1080-v2.png",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "seconds": 15,
-   "everyOther": true
-  },
-  {
-   "src": "slides/dated/bf-2026/bf-tv-basic-still-going-1920x1080.png",
-   "start": "2026-11-30",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "everyOther": true
-  },
-  {
-   "src": "slides/dated/bf-2026/01-LaunchType-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/02-ItsOnThisAfternoon-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/03-ComeInToday-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/04-ShopSmall-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/05-PickAnyTwoSaturday-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/06-WholeStore-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/07-MixAndMatch-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/08-NoLimitToday-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/09-TakeItHomeToday-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/10-BringAFriend-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/11-FillTheCart-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/12-CleanOutTheGarage-TV-1920x1080.jpg",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/lastchance-01-EndingSoon-TV-1920x1080.jpg",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/lastchance-02-LastChanceWeekend-TV-1920x1080.jpg",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/lastchance-03-StillOnThisWeekend-TV-1920x1080.jpg",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/lastchance-04-LastChance-EndsSunday-TV-1920x1080.jpg",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/lastchance-05-BringAFriend-TV-1920x1080.jpg",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  },
-  {
-   "src": "slides/dated/bf-2026/lastchance-06-FillTheCart-TV-1920x1080.jpg",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "seconds": 15,
-   "every": 3
-  }
- ],
- "datedEvery": 7,
- "returnPolicy": "New items: returns within 14 days with receipt and original packaging (up to 15% restocking fee). Used, marked down, special orders, services and rentals: all sales final. All rentals are final, no refunds.",
- "defaultSeconds": 20,
- "items": [
-  {
-   "type": "image",
-   "src": "slides/04-reviews-1100.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/302-ever-corp-baseball-local.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/05-gerber-convoy.jpg",
-   "seconds": 20,
-   "sku": [
-    "42G1066484"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/108-item-S000207825.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000207825"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/213-ever-cat-bodyboards.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/06-gerber-sumo.jpg",
-   "seconds": 20,
-   "sku": [
-    "42G31003928"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/17-svc-wax-price.jpg",
-   "seconds": 20,
-   "wide": "slides/17-svc-wax-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/200-ever-cash-surfboards.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/07-boysen-surfboard.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000201162"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/303-ever-corp-baseball-golf.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/08-yonex-vcore.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000200517",
-    "S000200518"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/10-ramp-tumbleweed.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000201762"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/11-tm-qi10-hybrid.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000204263"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/304-ever-corp-rawlings-easton.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/14-sell-wavestorm-8ft.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000209045",
-    "S000209049",
-    "S000209052",
-    "S000209053"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/18-svc-regrip-price.jpg",
-   "seconds": 20,
-   "wide": "slides/18-svc-regrip-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/225-ever-trade-surf.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/15-sell2-micron-magic-120.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000167739"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/326-cash-racquet-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/305-ever-corp-golf-teal.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/327-cash-racquet-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/201-ever-cash-soft-top.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/328-cash-racquet-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/329-cash-golf-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/186-item-S000187490.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000187490"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/330-cash-golf-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/306-ever-corp-bats-reuse.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/331-cash-golf-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/497-svc-tubes-tires-wide.jpg",
-   "seconds": 20,
-   "full": "slides/497-svc-tubes-tires-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/332-cash-skate-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/333-cash-soccer-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/307-ever-corp-basketball-online.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/334-cash-snow-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/335-cash-snow-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/336-cash-baseball-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/202-ever-cash-golfclubs.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/337-cash-baseball-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/308-ever-corp-softball-team.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/338-cash-rollerskate-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/339-cash-rollerskate-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/340-cash-surf-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/309-ever-corp-golf-putt.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/341-cash-surf-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/342-cash-wetsuits-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/188-item-40S106416.jpg",
-   "seconds": 20,
-   "sku": [
-    "40S106416"
-   ],
-   "full": "slides/188-item-40S106416-full.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/343-cash-wetsuits-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/344-cash-wetsuits-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/310-ever-corp-golf-bag.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/345-cash-outdoor-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/203-ever-cash-ballgloves.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/346-cash-outdoor-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/347-cash-outdoor-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/311-ever-corp-golfer.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/348-cash-fitness-a.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/349-cash-fitness-b.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/350-cash-fitness-c.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/400-sell-S000208948.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/312-ever-corp-pickleball.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/496-svc-snow-menu-wide.jpg",
-   "seconds": 20,
-   "full": "slides/496-svc-snow-menu-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/401-sell-S000210079.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/402-sell-S000206501.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/403-sell-S000179409.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/206-ever-cash-dumbbells.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/313-ever-corp-discgolf-teens.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/460-ever-discgolf-hq-full.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/189-item-40S106417.jpg",
-   "seconds": 20,
-   "sku": [
-    "40S106417"
-   ],
-   "full": "slides/189-item-40S106417-full.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/404-sell-S000208486.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/405-sell-S000187523.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/406-sell-S000208731.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/314-ever-corp-golf-recycle.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/17-svc-wax-price.jpg",
-   "seconds": 20,
-   "wide": "slides/17-svc-wax-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/407-sell-S000206606.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/408-sell-S000206902.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/409-sell-S000201753.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/410-sell-S000207299.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/315-ever-corp-local-sports.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/411-sell-S000209122.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/412-sell-S000206676.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/207-ever-cash-wetsuits.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/413-sell-S000209966.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/18-svc-regrip-price.jpg",
-   "seconds": 20,
-   "wide": "slides/18-svc-regrip-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/316-ever-corp-golf-course.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/420-snow-clearance.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/430-hat-pirates.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/190-item-40S107200.jpg",
-   "seconds": 20,
-   "sku": [
-    "40S107200"
-   ],
-   "full": "slides/190-item-40S107200-full.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/431-hat-oceanside.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/432-hat-southo.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/317-ever-corp-soccer.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/433-hat-missionvista.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/434-hat-group.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/440-gerber-knives-3up.jpg",
-   "seconds": 20,
-   "sku": [
-    "42G1066484",
-    "42G31003928"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/221-ever-cat-baseball.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/497-svc-tubes-tires-wide.jpg",
-   "seconds": 20,
-   "full": "slides/497-svc-tubes-tires-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/318-ever-corp-reuse-recycle.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/441-giftcard-1.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/208-ever-cash-tennis.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/191-item-S000210296.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210296"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/442-giftcard-3.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/443-giftcard-4.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/235-ever-online-3.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/444-giftcard-6.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/319-ever-corp-hackysacks.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/445-giftcard-meme-2.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/446-giftcard-meme-3.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/222-ever-cat-discgolf.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/447-giftcard-meme-7.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/320-ever-corp-golf-yellow.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/209-ever-cash-bodyboards.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/321-ever-corp-golf-recycle2.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/464-item-80YHL1V.jpg",
-   "seconds": 20,
-   "sku": [
-    "80YHL1V"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/322-ever-corp-kettlebell.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/456-giftcard-meme-8.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/457-wax-meme-skeptical-kid.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/458-surf-meme-distracted.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/324-ever-corp-discgolf-pack.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/459-hiring-meme-bus.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/211-ever-cash-discgolf.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/461-cat-discraft-selection.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/496-svc-snow-menu-wide.jpg",
-   "seconds": 20,
-   "full": "slides/496-svc-snow-menu-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/465-item-80YG9T6.jpg",
-   "seconds": 20,
-   "sku": [
-    "80YG9T6"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/466-sell-nidecker-gamma-apx.png",
-   "seconds": 20,
-   "sku": [
-    "S000189219"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/467-sell-dawes-roundhouse.png",
-   "seconds": 20,
-   "sku": [
-    "S000207000"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/468-cash-for-bikes.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/469-swim-snorkel.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/471-cash-for-golf-clubs.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/472-snowboards.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/473-meme-surf-or-snow.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/474-swim-goggles-clearance.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/475-cash-skateboards.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/476-cat-pickleball.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/477-sell-yes4all-mats.jpg",
-   "seconds": 20,
-   "sku": [
-    "80YAMNS",
-    "80YAPMB",
-    "80YK4ZL"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/478-sell-yes4all-power-cage.png",
-   "seconds": 20,
-   "sku": [
-    "80YJZLB"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/479-sell-yes4all-foam-mats.png",
-   "seconds": 20,
-   "sku": [
-    "80YPVMZ",
-    "80YFNUJ",
-    "80YYJ9A"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/480-category-baseball.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/481-cash-tennis-racquets.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/482-category-ball-gloves.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/483-nidecker-gun-S000189218.png",
-   "seconds": 20,
-   "sku": [
-    "S000189218"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/484-sell-peloton-dumbbells.png",
-   "seconds": 20,
-   "sku": [
-    "40SPELOTON25",
-    "40SPELOTON30"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/485-sell-peloton-30lb.png",
-   "seconds": 20,
-   "sku": [
-    "40SPELOTON30"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/486-sell-peloton-25lb.png",
-   "seconds": 20,
-   "sku": [
-    "40SPELOTON25"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/487-cash-store-credit-50-more.png",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/488-sell-shelter-wetsuits-wide.jpg",
-   "seconds": 20,
-   "full": "slides/488-sell-shelter-wetsuits-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/489-sell-mizuno-pro-irons-wide.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000208106"
-   ],
-   "full": "slides/489-sell-mizuno-pro-irons-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/490-credit-good-for-1-year.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/491-credit-year-resets.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/492-credit-fresh-year.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/493-credit-next-find.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/494-credit-number-keeps-it-yours.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/495-credit-snap-keep-handy.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/498-cash-bodyboards-wide.jpg",
-   "seconds": 20,
-   "full": "slides/498-cash-bodyboards-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/499-sell-tp5x-wide.jpg",
-   "seconds": 20,
-   "full": "slides/499-sell-tp5x-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/500-sell-paradym-ai-smoke-driver-wide.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210509"
-   ],
-   "full": "slides/500-sell-paradym-ai-smoke-driver-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/501-cash-for-snowboards-wide.jpg",
-   "seconds": 20,
-   "full": "slides/501-cash-for-snowboards-wide.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/502-item-S000210600.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210600"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/503-item-S000210601.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210601"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/504-item-S000210602.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210602"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/505-item-S000210599.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210599"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/506-sell-new-taylormade-arrivals.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000210600",
-    "S000210601",
-    "S000210602",
-    "S000210599"
-   ],
-   "full": "slides/506-sell-new-taylormade-arrivals.jpg"
-  },
-  {
-   "type": "image",
-   "src": "slides/507-item-sunnyfeel-wagons.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/508-cash-snowboard-boots.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/509-cash-golf-push-carts.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/510-item-head-rx-one.jpg",
-   "seconds": 20,
-   "sku": [
-    "HED344309S",
-    "HED344309M"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/512-item-cash-for-snowboards.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/513-item-skateboards.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/514-item-S000189750.jpg",
-   "seconds": 20,
-   "sku": [
-    "S000189750"
-   ]
-  },
-  {
-   "type": "image",
-   "src": "slides/515-item-cash-for-gloves-balls.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/462-signup-fivestars-v6.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/325-ever-corp-baseball-batter.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
-   "src": "slides/463-signup-kit-email-v6.jpg",
-   "seconds": 20
-  }
- ]
+  "dated": [
+    {
+      "src": "slides/dated/PIAS_Oceanside_TurkeyTrot_2026_TV_1920x1080.jpg",
+      "start": "2026-11-19",
+      "end": "2026-11-26",
+      "seconds": 15
+    },
+    {
+      "src": "slides/dated/PIAS_HolidayHours_Thanksgiving_BlackFriday_2026_3up_TV_1920x1080.png",
+      "start": "2026-11-02",
+      "end": "2026-11-27",
+      "seconds": 15
+    },
+    {
+      "src": "slides/dated/PIAS_HolidayHours_Christmas_NewYear_2026_dated_TV_1920x1080.png",
+      "start": "2026-12-07",
+      "end": "2027-01-01",
+      "seconds": 15
+    },
+    {
+      "src": "slides/dated/bf-2026/bf-tv-basic-1920x1080-v2.png",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "seconds": 15,
+      "everyOther": true
+    },
+    {
+      "src": "slides/dated/bf-2026/bf-tv-basic-still-going-1920x1080.png",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "everyOther": true
+    },
+    {
+      "src": "slides/dated/bf-2026/01-LaunchType-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/02-ItsOnThisAfternoon-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/03-ComeInToday-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/04-ShopSmall-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/05-PickAnyTwoSaturday-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/06-WholeStore-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/07-MixAndMatch-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/08-NoLimitToday-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/09-TakeItHomeToday-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/10-BringAFriend-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/11-FillTheCart-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/12-CleanOutTheGarage-TV-1920x1080.jpg",
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/lastchance-01-EndingSoon-TV-1920x1080.jpg",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/lastchance-02-LastChanceWeekend-TV-1920x1080.jpg",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/lastchance-03-StillOnThisWeekend-TV-1920x1080.jpg",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/lastchance-04-LastChance-EndsSunday-TV-1920x1080.jpg",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/lastchance-05-BringAFriend-TV-1920x1080.jpg",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    },
+    {
+      "src": "slides/dated/bf-2026/lastchance-06-FillTheCart-TV-1920x1080.jpg",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "seconds": 15,
+      "every": 3
+    }
+  ],
+  "datedEvery": 7,
+  "returnPolicy": "New items: returns within 14 days with receipt and original packaging (up to 15% restocking fee). Used, marked down, special orders, services and rentals: all sales final. All rentals are final, no refunds.",
+  "defaultSeconds": 20,
+  "items": [
+    {
+      "type": "image",
+      "src": "slides/04-reviews-1100.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/302-ever-corp-baseball-local.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/05-gerber-convoy.jpg",
+      "seconds": 20,
+      "sku": [
+        "42G1066484"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/108-item-S000207825.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000207825"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/213-ever-cat-bodyboards.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/06-gerber-sumo.jpg",
+      "seconds": 20,
+      "sku": [
+        "42G31003928"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/17-svc-wax-price.jpg",
+      "seconds": 20,
+      "wide": "slides/17-svc-wax-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/200-ever-cash-surfboards.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/07-boysen-surfboard.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000201162"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/303-ever-corp-baseball-golf.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/08-yonex-vcore.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000200517",
+        "S000200518"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/10-ramp-tumbleweed.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000201762"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/11-tm-qi10-hybrid.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000204263"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/304-ever-corp-rawlings-easton.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/14-sell-wavestorm-8ft.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000209045",
+        "S000209049",
+        "S000209052",
+        "S000209053"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/18-svc-regrip-price.jpg",
+      "seconds": 20,
+      "wide": "slides/18-svc-regrip-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/225-ever-trade-surf.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/15-sell2-micron-magic-120.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000167739"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/326-cash-racquet-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/305-ever-corp-golf-teal.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/327-cash-racquet-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/201-ever-cash-soft-top.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/328-cash-racquet-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/329-cash-golf-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/186-item-S000187490.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000187490"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/330-cash-golf-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/306-ever-corp-bats-reuse.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/331-cash-golf-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/497-svc-tubes-tires-wide.jpg",
+      "seconds": 20,
+      "full": "slides/497-svc-tubes-tires-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/332-cash-skate-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/333-cash-soccer-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/307-ever-corp-basketball-online.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/334-cash-snow-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/335-cash-snow-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/336-cash-baseball-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/202-ever-cash-golfclubs.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/337-cash-baseball-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/308-ever-corp-softball-team.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/338-cash-rollerskate-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/339-cash-rollerskate-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/340-cash-surf-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/309-ever-corp-golf-putt.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/341-cash-surf-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/342-cash-wetsuits-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/188-item-40S106416.jpg",
+      "seconds": 20,
+      "sku": [
+        "40S106416"
+      ],
+      "full": "slides/188-item-40S106416-full.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/343-cash-wetsuits-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/344-cash-wetsuits-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/310-ever-corp-golf-bag.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/345-cash-outdoor-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/203-ever-cash-ballgloves.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/346-cash-outdoor-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/347-cash-outdoor-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/311-ever-corp-golfer.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/348-cash-fitness-a.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/349-cash-fitness-b.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/350-cash-fitness-c.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/400-sell-S000208948.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/312-ever-corp-pickleball.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/496-svc-snow-menu-wide.jpg",
+      "seconds": 20,
+      "full": "slides/496-svc-snow-menu-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/401-sell-S000210079.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/402-sell-S000206501.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/403-sell-S000179409.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/206-ever-cash-dumbbells.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/313-ever-corp-discgolf-teens.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/460-ever-discgolf-hq-full.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/189-item-40S106417.jpg",
+      "seconds": 20,
+      "sku": [
+        "40S106417"
+      ],
+      "full": "slides/189-item-40S106417-full.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/404-sell-S000208486.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/405-sell-S000187523.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/406-sell-S000208731.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/314-ever-corp-golf-recycle.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/17-svc-wax-price.jpg",
+      "seconds": 20,
+      "wide": "slides/17-svc-wax-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/407-sell-S000206606.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/408-sell-S000206902.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/409-sell-S000201753.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/410-sell-S000207299.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/315-ever-corp-local-sports.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/411-sell-S000209122.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/412-sell-S000206676.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/207-ever-cash-wetsuits.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/413-sell-S000209966.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/18-svc-regrip-price.jpg",
+      "seconds": 20,
+      "wide": "slides/18-svc-regrip-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/316-ever-corp-golf-course.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/420-snow-clearance.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/430-hat-pirates.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/190-item-40S107200.jpg",
+      "seconds": 20,
+      "sku": [
+        "40S107200"
+      ],
+      "full": "slides/190-item-40S107200-full.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/431-hat-oceanside.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/432-hat-southo.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/317-ever-corp-soccer.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/433-hat-missionvista.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/434-hat-group.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/440-gerber-knives-3up.jpg",
+      "seconds": 20,
+      "sku": [
+        "42G1066484",
+        "42G31003928"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/221-ever-cat-baseball.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/497-svc-tubes-tires-wide.jpg",
+      "seconds": 20,
+      "full": "slides/497-svc-tubes-tires-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/318-ever-corp-reuse-recycle.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/441-giftcard-1.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/208-ever-cash-tennis.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/191-item-S000210296.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000210296"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/442-giftcard-3.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/443-giftcard-4.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/235-ever-online-3.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/444-giftcard-6.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/319-ever-corp-hackysacks.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/445-giftcard-meme-2.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/446-giftcard-meme-3.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/222-ever-cat-discgolf.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/447-giftcard-meme-7.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/320-ever-corp-golf-yellow.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/209-ever-cash-bodyboards.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/321-ever-corp-golf-recycle2.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/464-item-80YHL1V.jpg",
+      "seconds": 20,
+      "sku": [
+        "80YHL1V"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/322-ever-corp-kettlebell.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/456-giftcard-meme-8.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/457-wax-meme-skeptical-kid.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/458-surf-meme-distracted.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/324-ever-corp-discgolf-pack.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/459-hiring-meme-bus.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/211-ever-cash-discgolf.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/461-cat-discraft-selection.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/496-svc-snow-menu-wide.jpg",
+      "seconds": 20,
+      "full": "slides/496-svc-snow-menu-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/465-item-80YG9T6.jpg",
+      "seconds": 20,
+      "sku": [
+        "80YG9T6"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/466-sell-nidecker-gamma-apx.png",
+      "seconds": 20,
+      "sku": [
+        "S000189219"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/467-sell-dawes-roundhouse.png",
+      "seconds": 20,
+      "sku": [
+        "S000207000"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/468-cash-for-bikes.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/469-swim-snorkel.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/471-cash-for-golf-clubs.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/472-snowboards.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/473-meme-surf-or-snow.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/474-swim-goggles-clearance.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/475-cash-skateboards.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/476-cat-pickleball.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/477-sell-yes4all-mats.jpg",
+      "seconds": 20,
+      "sku": [
+        "80YAMNS",
+        "80YAPMB",
+        "80YK4ZL"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/478-sell-yes4all-power-cage.png",
+      "seconds": 20,
+      "sku": [
+        "80YJZLB"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/479-sell-yes4all-foam-mats.png",
+      "seconds": 20,
+      "sku": [
+        "80YPVMZ",
+        "80YFNUJ",
+        "80YYJ9A"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/480-category-baseball.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/481-cash-tennis-racquets.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/482-category-ball-gloves.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/483-nidecker-gun-S000189218.png",
+      "seconds": 20,
+      "sku": [
+        "S000189218"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/484-sell-peloton-dumbbells.png",
+      "seconds": 20,
+      "sku": [
+        "40SPELOTON25",
+        "40SPELOTON30"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/485-sell-peloton-30lb.png",
+      "seconds": 20,
+      "sku": [
+        "40SPELOTON30"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/486-sell-peloton-25lb.png",
+      "seconds": 20,
+      "sku": [
+        "40SPELOTON25"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/487-cash-store-credit-50-more.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/488-sell-shelter-wetsuits-wide.jpg",
+      "seconds": 20,
+      "full": "slides/488-sell-shelter-wetsuits-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/489-sell-mizuno-pro-irons-wide.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000208106"
+      ],
+      "full": "slides/489-sell-mizuno-pro-irons-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/490-credit-good-for-1-year.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/491-credit-year-resets.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/492-credit-fresh-year.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/493-credit-next-find.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/494-credit-number-keeps-it-yours.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/495-credit-snap-keep-handy.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/498-cash-bodyboards-wide.jpg",
+      "seconds": 20,
+      "full": "slides/498-cash-bodyboards-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/499-sell-tp5x-wide.jpg",
+      "seconds": 20,
+      "full": "slides/499-sell-tp5x-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/500-sell-paradym-ai-smoke-driver-wide.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000210509"
+      ],
+      "full": "slides/500-sell-paradym-ai-smoke-driver-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/501-cash-for-snowboards-wide.jpg",
+      "seconds": 20,
+      "full": "slides/501-cash-for-snowboards-wide.jpg"
+    },
+    {
+      "type": "image",
+      "src": "slides/502-item-S000210600.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000210600"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/504-item-S000210602.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000210602"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/505-item-S000210599.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000210599"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/507-item-sunnyfeel-wagons.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/508-cash-snowboard-boots.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/509-cash-golf-push-carts.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/510-item-head-rx-one.jpg",
+      "seconds": 20,
+      "sku": [
+        "HED344309S",
+        "HED344309M"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/512-item-cash-for-snowboards.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/513-item-skateboards.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/514-item-S000189750.jpg",
+      "seconds": 20,
+      "sku": [
+        "S000189750"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "slides/515-item-cash-for-gloves-balls.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/462-signup-fivestars-v6.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/325-ever-corp-baseball-batter.jpg",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/463-signup-kit-email-v6.jpg",
+      "seconds": 20
+    }
+  ]
 }
