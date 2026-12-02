@@ -466,7 +466,10 @@
     {
       "type": "image",
       "src": "slides/400-sell-S000208948.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000208948"
+      ]
     },
     {
       "type": "image",
@@ -482,17 +485,26 @@
     {
       "type": "image",
       "src": "slides/401-sell-S000210079.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000210079"
+      ]
     },
     {
       "type": "image",
       "src": "slides/402-sell-S000206501.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000206501"
+      ]
     },
     {
       "type": "image",
       "src": "slides/403-sell-S000179409.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000179409"
+      ]
     },
     {
       "type": "image",
@@ -521,7 +533,10 @@
     {
       "type": "image",
       "src": "slides/406-sell-S000208731.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000208731"
+      ]
     },
     {
       "type": "image",
@@ -531,17 +546,26 @@
     {
       "type": "image",
       "src": "slides/407-sell-S000206606.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000206606"
+      ]
     },
     {
       "type": "image",
       "src": "slides/409-sell-S000201753.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000201753"
+      ]
     },
     {
       "type": "image",
       "src": "slides/410-sell-S000207299.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000207299"
+      ]
     },
     {
       "type": "image",
@@ -551,12 +575,18 @@
     {
       "type": "image",
       "src": "slides/411-sell-S000209122.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000209122"
+      ]
     },
     {
       "type": "image",
       "src": "slides/412-sell-S000206676.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000206676"
+      ]
     },
     {
       "type": "image",
@@ -566,7 +596,10 @@
     {
       "type": "image",
       "src": "slides/413-sell-S000209966.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000209966"
+      ]
     },
     {
       "type": "image",
