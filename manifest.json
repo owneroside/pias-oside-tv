@@ -175,14 +175,6 @@
     },
     {
       "type": "image",
-      "src": "slides/05-gerber-convoy.jpg",
-      "seconds": 20,
-      "sku": [
-        "42G1066484"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/108-item-S000207825.jpg",
       "seconds": 20,
       "sku": [
@@ -233,14 +225,6 @@
       "sku": [
         "S000200517",
         "S000200518"
-      ]
-    },
-    {
-      "type": "image",
-      "src": "slides/10-ramp-tumbleweed.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000201762"
       ]
     },
     {
@@ -446,11 +430,6 @@
     },
     {
       "type": "image",
-      "src": "slides/345-cash-outdoor-a.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
       "src": "slides/203-ever-cash-ballgloves.jpg",
       "seconds": 20
     },
@@ -487,7 +466,10 @@
     {
       "type": "image",
       "src": "slides/400-sell-S000208948.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000208948"
+      ]
     },
     {
       "type": "image",
@@ -503,17 +485,26 @@
     {
       "type": "image",
       "src": "slides/401-sell-S000210079.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000210079"
+      ]
     },
     {
       "type": "image",
       "src": "slides/402-sell-S000206501.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000206501"
+      ]
     },
     {
       "type": "image",
       "src": "slides/403-sell-S000179409.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000179409"
+      ]
     },
     {
       "type": "image",
@@ -541,18 +532,11 @@
     },
     {
       "type": "image",
-      "src": "slides/404-sell-S000208486.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/405-sell-S000187523.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
       "src": "slides/406-sell-S000208731.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000208731"
+      ]
     },
     {
       "type": "image",
@@ -561,29 +545,27 @@
     },
     {
       "type": "image",
-      "src": "slides/17-svc-wax-price.jpg",
-      "seconds": 20,
-      "wide": "slides/17-svc-wax-wide.jpg"
-    },
-    {
-      "type": "image",
       "src": "slides/407-sell-S000206606.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/408-sell-S000206902.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000206606"
+      ]
     },
     {
       "type": "image",
       "src": "slides/409-sell-S000201753.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000201753"
+      ]
     },
     {
       "type": "image",
       "src": "slides/410-sell-S000207299.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000207299"
+      ]
     },
     {
       "type": "image",
@@ -593,12 +575,18 @@
     {
       "type": "image",
       "src": "slides/411-sell-S000209122.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000209122"
+      ]
     },
     {
       "type": "image",
       "src": "slides/412-sell-S000206676.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "S000206676"
+      ]
     },
     {
       "type": "image",
@@ -608,13 +596,10 @@
     {
       "type": "image",
       "src": "slides/413-sell-S000209966.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/18-svc-regrip-price.jpg",
       "seconds": 20,
-      "wide": "slides/18-svc-regrip-wide.jpg"
+      "sku": [
+        "S000209966"
+      ]
     },
     {
       "type": "image",
@@ -667,23 +652,8 @@
     },
     {
       "type": "image",
-      "src": "slides/440-gerber-knives-3up.jpg",
-      "seconds": 20,
-      "sku": [
-        "42G1066484",
-        "42G31003928"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/221-ever-cat-baseball.jpg",
       "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/497-svc-tubes-tires-wide.jpg",
-      "seconds": 20,
-      "full": "slides/497-svc-tubes-tires-wide.jpg"
     },
     {
       "type": "image",
@@ -735,37 +705,12 @@
     },
     {
       "type": "image",
-      "src": "slides/445-giftcard-meme-2.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/446-giftcard-meme-3.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
       "src": "slides/222-ever-cat-discgolf.jpg",
       "seconds": 20
     },
     {
       "type": "image",
-      "src": "slides/447-giftcard-meme-7.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
       "src": "slides/320-ever-corp-golf-yellow.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/209-ever-cash-bodyboards.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/321-ever-corp-golf-recycle2.jpg",
       "seconds": 20
     },
     {
@@ -783,27 +728,7 @@
     },
     {
       "type": "image",
-      "src": "slides/456-giftcard-meme-8.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/457-wax-meme-skeptical-kid.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/458-surf-meme-distracted.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
       "src": "slides/324-ever-corp-discgolf-pack.jpg",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/459-hiring-meme-bus.jpg",
       "seconds": 20
     },
     {
@@ -815,12 +740,6 @@
       "type": "image",
       "src": "slides/461-cat-discraft-selection.jpg",
       "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/496-svc-snow-menu-wide.jpg",
-      "seconds": 20,
-      "full": "slides/496-svc-snow-menu-wide.jpg"
     },
     {
       "type": "image",
@@ -853,27 +772,12 @@
     },
     {
       "type": "image",
-      "src": "slides/469-swim-snorkel.png",
-      "seconds": 20
-    },
-    {
-      "type": "image",
       "src": "slides/471-cash-for-golf-clubs.png",
       "seconds": 20
     },
     {
       "type": "image",
       "src": "slides/472-snowboards.png",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/473-meme-surf-or-snow.png",
-      "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/474-swim-goggles-clearance.png",
       "seconds": 20
     },
     {
@@ -885,16 +789,6 @@
       "type": "image",
       "src": "slides/476-cat-pickleball.png",
       "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/477-sell-yes4all-mats.jpg",
-      "seconds": 20,
-      "sku": [
-        "80YAMNS",
-        "80YAPMB",
-        "80YK4ZL"
-      ]
     },
     {
       "type": "image",
@@ -944,22 +838,6 @@
       "sku": [
         "40SPELOTON25",
         "40SPELOTON30"
-      ]
-    },
-    {
-      "type": "image",
-      "src": "slides/485-sell-peloton-30lb.png",
-      "seconds": 20,
-      "sku": [
-        "40SPELOTON30"
-      ]
-    },
-    {
-      "type": "image",
-      "src": "slides/486-sell-peloton-25lb.png",
-      "seconds": 20,
-      "sku": [
-        "40SPELOTON25"
       ]
     },
     {
