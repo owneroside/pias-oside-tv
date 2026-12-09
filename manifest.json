@@ -181,14 +181,6 @@
     },
     {
       "type": "image",
-      "src": "slides/108-item-S000207825.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000207825"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/213-ever-cat-bodyboards.jpg",
       "seconds": 20
     },
@@ -950,7 +942,12 @@
     {
       "type": "image",
       "src": "slides/507-item-sunnyfeel-wagons.jpg",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "40SSF47BLA",
+        "40SSF47BLU",
+        "40SSF47RED"
+      ]
     },
     {
       "type": "image",
