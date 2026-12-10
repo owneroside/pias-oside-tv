@@ -980,14 +980,6 @@
     },
     {
       "type": "image",
-      "src": "slides/514-item-S000189750.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000189750"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/515-item-cash-for-gloves-balls.jpg",
       "seconds": 20
     },
