@@ -986,7 +986,14 @@
     {
       "type": "image",
       "src": "slides/516-pit-viper-drop.png",
-      "seconds": 20
+      "seconds": 20,
+      "sku": [
+        "40SPVMIAMPR",
+        "40SPVMERKPW",
+        "40SPV1993ZR",
+        "40SPVRADIPR",
+        "40SPVMBULLDW"
+      ]
     },
     {
       "type": "image",
