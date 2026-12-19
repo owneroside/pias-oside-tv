@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T22:55:10.920813-08:00",
-  "updatedLabel": "10:55 PM PT",
+  "updated": "2026-12-19T05:08:45.260050-08:00",
+  "updatedLabel": "5:08 AM PT",
   "sourceUpdated": "2026-12-18T15:06:19-08:00",
   "sourceUpdatedLabel": "3:06 PM PT",
   "resorts": [
@@ -26,10 +26,6 @@
       "conditions": "Machine Groomed",
       "source": "mtnpowder",
       "sourceUpdated": "2026-12-18T12:58:04-08:00",
-      "snow72h": 0,
-      "snow72hSource": "open-meteo",
-      "snow72hPeakDay": null,
-      "forecastLabel": "Sunny",
       "statusLabel": "OPEN",
       "liftsLabel": "0 / 7",
       "runsLabel": "14 / 26",
@@ -56,15 +52,11 @@
       "baseIn": 12,
       "topIn": 18,
       "baseRange": "12 - 18",
-      "tempF": 35,
+      "tempF": 33,
       "tempSource": "resort",
       "conditions": "Machine Groomed",
       "source": "mtnpowder",
       "sourceUpdated": "2026-12-18T15:06:19-08:00",
-      "snow72h": 0,
-      "snow72hSource": "open-meteo",
-      "snow72hPeakDay": null,
-      "forecastLabel": "Sunny",
       "statusLabel": "OPEN",
       "liftsLabel": "0 / 11",
       "runsLabel": "12 / 31",
@@ -91,15 +83,11 @@
       "baseIn": 12,
       "topIn": 18,
       "baseRange": "12 - 18",
-      "tempF": 33,
+      "tempF": 30,
       "tempSource": "resort",
       "conditions": "Machine Groomed",
       "source": "mtnpowder",
       "sourceUpdated": "2026-12-18T12:55:46-08:00",
-      "snow72h": 0,
-      "snow72hSource": "open-meteo",
-      "snow72hPeakDay": null,
-      "forecastLabel": "Sunny",
       "statusLabel": "OPEN",
       "liftsLabel": "0 / 10",
       "runsLabel": "6 / 32",
@@ -127,7 +115,7 @@
       "baseIn": 18,
       "topIn": 28,
       "baseRange": null,
-      "tempF": 45,
+      "tempF": 40,
       "tempSource": "resort",
       "conditions": null,
       "hoursLabel": "West 9:00 AM - 10:00 PM",
@@ -136,12 +124,8 @@
       "areas": {
         "west": "9:00 AM - 10:00 PM",
         "east": "Closed",
-        "yeti": null
+        "yeti": "10:00 AM - 4:00 PM"
       },
-      "snow72h": 0,
-      "snow72hSource": "open-meteo",
-      "snow72hPeakDay": null,
-      "forecastLabel": "Sunny",
       "statusLabel": "OPEN",
       "liftsLabel": "5 / 12",
       "runsLabel": "9 / 49",
@@ -172,10 +156,6 @@
       "conditions": "Machine Groomed",
       "source": "mtnpowder",
       "sourceUpdated": "2026-12-18T11:26:10-08:00",
-      "snow72h": 7,
-      "snow72hSource": "open-meteo",
-      "snow72hPeakDay": "Sun",
-      "forecastLabel": "Snow Sun",
       "statusLabel": "OPEN",
       "liftsLabel": "0 / 25",
       "runsLabel": "168 / 181",
@@ -211,10 +191,6 @@
       "sourceUpdated": "2026-12-15T14:38:49.357000+00:00",
       "reportStale": true,
       "roads": "Open, no chains",
-      "snow72h": 0,
-      "snow72hSource": "open-meteo",
-      "snow72hPeakDay": null,
-      "forecastLabel": "Sunny",
       "statusLabel": "OPEN",
       "liftsLabel": "2 / 4",
       "runsLabel": "3 / 26",
@@ -224,5 +200,7 @@
       "snow48hLabel": null
     }
   ],
-  "errors": []
+  "errors": [
+    "open-meteo: HTTP Error 429: Too Many Requests"
+  ]
 }
