@@ -1,18 +1,6 @@
 {
   "dated": [
     {
-      "src": "slides/dated/PIAS_Oceanside_TurkeyTrot_2026_TV_1920x1080.jpg",
-      "start": "2026-11-19",
-      "end": "2026-11-26",
-      "seconds": 15
-    },
-    {
-      "src": "slides/dated/PIAS_HolidayHours_Thanksgiving_BlackFriday_2026_3up_TV_1920x1080.png",
-      "start": "2026-11-02",
-      "end": "2026-11-27",
-      "seconds": 15
-    },
-    {
       "src": "slides/dated/PIAS_HolidayHours_Christmas_NewYear_2026_dated_TV_1920x1080.png",
       "start": "2026-12-07",
       "end": "2027-01-01",
@@ -23,163 +11,12 @@
       "start": "2026-12-19",
       "end": "2026-12-25",
       "seconds": 15
-    },
-    {
-      "src": "slides/dated/bf-2026/bf-tv-basic-1920x1080-v2.png",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "seconds": 15,
-      "everyOther": true
-    },
-    {
-      "src": "slides/dated/bf-2026/bf-tv-basic-still-going-1920x1080.png",
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "everyOther": true
-    },
-    {
-      "src": "slides/dated/bf-2026/01-LaunchType-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/02-ItsOnThisAfternoon-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/03-ComeInToday-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/04-ShopSmall-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/05-PickAnyTwoSaturday-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/06-WholeStore-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/07-MixAndMatch-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/08-NoLimitToday-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/09-TakeItHomeToday-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/10-BringAFriend-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/11-FillTheCart-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/12-CleanOutTheGarage-TV-1920x1080.jpg",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/lastchance-01-EndingSoon-TV-1920x1080.jpg",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/lastchance-02-LastChanceWeekend-TV-1920x1080.jpg",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/lastchance-03-StillOnThisWeekend-TV-1920x1080.jpg",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/lastchance-04-LastChance-EndsSunday-TV-1920x1080.jpg",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/lastchance-05-BringAFriend-TV-1920x1080.jpg",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/bf-2026/lastchance-06-FillTheCart-TV-1920x1080.jpg",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "seconds": 15,
-      "every": 3
-    },
-    {
-      "src": "slides/dated/fitness-buy-drive-2026/tv-loop-1920x1080.png",
-      "start": "2026-12-07",
-      "end": "2026-12-12",
-      "seconds": 15
     }
   ],
   "datedEvery": 7,
   "returnPolicy": "New items: returns within 14 days with receipt and original packaging (up to 15% restocking fee). Used, marked down, special orders, services and rentals: all sales final. All rentals are final, no refunds.",
   "defaultSeconds": 20,
   "items": [
-    {
-      "type": "image",
-      "src": "slides/04-reviews-1100.jpg",
-      "seconds": 20
-    },
     {
       "type": "image",
       "src": "slides/302-ever-corp-baseball-local.jpg",
@@ -189,14 +26,6 @@
       "type": "image",
       "src": "slides/213-ever-cat-bodyboards.jpg",
       "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/06-gerber-sumo.jpg",
-      "seconds": 20,
-      "sku": [
-        "42G31003928"
-      ]
     },
     {
       "type": "image",
@@ -221,15 +50,6 @@
       "type": "image",
       "src": "slides/303-ever-corp-baseball-golf.jpg",
       "seconds": 20
-    },
-    {
-      "type": "image",
-      "src": "slides/08-yonex-vcore.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000200517",
-        "S000200518"
-      ]
     },
     {
       "type": "image",
@@ -676,14 +496,6 @@
     },
     {
       "type": "image",
-      "src": "slides/191-item-S000210296.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000210296"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/442-giftcard-3.jpg",
       "seconds": 20
     },
@@ -923,14 +735,6 @@
     },
     {
       "type": "image",
-      "src": "slides/504-item-S000210602.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000210602"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/505-item-S000210599.jpg",
       "seconds": 20,
       "sku": [
@@ -992,6 +796,26 @@
         "40SPVRADIPR",
         "40SPVMBULLDW"
       ]
+    },
+    {
+      "type": "image",
+      "src": "slides/517-falke-ski-socks.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/518-cash-for-snowboard-bindings.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/519-giro-goggles-drop.png",
+      "seconds": 20
+    },
+    {
+      "type": "image",
+      "src": "slides/520-giro-vivid-womens-goggles.png",
+      "seconds": 20
     },
     {
       "type": "image",
