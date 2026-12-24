@@ -377,14 +377,6 @@
     },
     {
       "type": "image",
-      "src": "slides/409-sell-S000201753.jpg",
-      "seconds": 20,
-      "sku": [
-        "S000201753"
-      ]
-    },
-    {
-      "type": "image",
       "src": "slides/410-sell-S000207299.jpg",
       "seconds": 20,
       "sku": [
