@@ -815,6 +815,12 @@
    "type": "image",
    "src": "slides/463-signup-kit-email-v6.jpg",
    "seconds": 20
+  },
+  {
+   "type": "image",
+   "src": "slides/524-hq-pets-up-to-50-off-dog-gear.png",
+   "seconds": 20,
+   "end": "2027-01-31"
   }
  ]
 }
