@@ -470,11 +470,6 @@
   },
   {
    "type": "image",
-   "src": "slides/441-giftcard-1.jpg",
-   "seconds": 20
-  },
-  {
-   "type": "image",
    "src": "slides/208-ever-cash-tennis.jpg",
    "seconds": 20
   },
@@ -806,6 +801,11 @@
    "src": "slides/524-hq-pets-up-to-50-off-dog-gear.png",
    "seconds": 20,
    "end": "2027-01-31"
+  },
+  {
+   "type": "image",
+   "src": "slides/525-standard-gift-cards-anniversary.png",
+   "seconds": 20
   }
  ]
 }
