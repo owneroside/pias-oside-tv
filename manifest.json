@@ -11,6 +11,12 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "seconds": 15
+  },
+  {
+   "src": "slides/dated/PIAS_RegularHours_ComePlay_2027_dated_TV_1920x1080.png",
+   "start": "2027-01-02",
+   "end": "2099-12-31",
+   "seconds": 15
   }
  ],
  "datedEvery": 7,
